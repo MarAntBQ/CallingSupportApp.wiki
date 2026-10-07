@@ -48,7 +48,7 @@ Fuente: [README.md](https://github.com/MarAntBQ/CallingSupportApp/blob/main/READ
 
 **Alternativa descartada:** copiar la identidad visual de sitios o aplicaciones de la Iglesia.
 
-Fuente: [DESIGN.md](https://github.com/MarAntBQ/CallingSupportApp/blob/main/DESIGN.md), [issue #77](https://github.com/MarAntBQ/CallingSupportApp/issues/77) y [Manual General 38.8.24.2](https://www.churchofjesuschrist.org/tools/help/use-of-online-resources-in-church-callings?lang=spa).
+Fuente: [DESIGN.md](https://github.com/MarAntBQ/CallingSupportApp/blob/main/DESIGN.md), [issue #77](https://github.com/MarAntBQ/CallingSupportApp/issues/77) y [Manual General 38.8.21.2](https://www.churchofjesuschrist.org/study/manual/general-handbook/38-church-policies-and-guidelines?lang=spa#title_number158).
 
 ## Versiones del stack
 
